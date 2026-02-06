@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f6f8;
+    color: #1a1a1a;
+}
+
+/* Layout */
+.layout {
+    max-width: 1100px;
+    margin: 60px auto;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+/* Left Panel */
+.left {
+    padding: 50px 35px;
+    background: #111827;
+    color: #e5e7eb;
+}
+
+.identity h1 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.role {
+    margin-top: 6px;
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+.block {
+    margin-top: 40px;
+}
+
+.block h3 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    color: #9ca3af;
+}
+
+.block p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Skills */
+.skills {
+    list-style: none;
+}
+
+.skills li {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Right Panel */
+.right {
+    padding: 60px 60px;
+}
+
+.right section {
+    margin-bottom: 50px;
+}
+
+.right h2 {
+    font-size: 18px;
+    margin-bottom: 18px;
+    font-weight: 600;
+    color: #111827;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 8px;
+}
+
+.item {
+    margin-bottom: 25px;
+}
+
+.item-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-head h4 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.item-head span {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.right p {
+    margin-top: 10px;
+    line-height: 1.7;
+    font-size: 14px;
+    color: #374151;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .left, .right {
+        padding: 40px 25px;
+    }
+}
